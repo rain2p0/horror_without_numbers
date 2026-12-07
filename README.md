@@ -18,7 +18,7 @@ Run `npm run build`. Upload the contents of `dist/` to any static host. All asse
 
 ## Artwork
 
-Source: Google Drive. Session 1 starts with a pre-title page, then its cover and pages 00–09. Session 2 includes its title page and pages 00–17. Session 3 includes pages 01–22, opening on the Eden title page. The PNG files are full-resolution originals for readable zooming.
+Source: Google Drive. Session 1 starts with a pre-title page, then its cover and pages 00–09. Session 2 includes its title page and pages 00–17. Session 3 includes pages 01–23, opening on the Eden title page. The PNG files are full-resolution originals for readable zooming.
 
 To add pages, copy `Iron-Lung-Page-NN.png` for Session 1, `Iron-Lung-Session-02-Page-NN.png` for Session 2, or `Horror-Without-Numbers-Session-03-Page-NN.png` for Session 3 into `public/comics/` and rebuild. The build reads image dimensions and orders each session numerically. Keep one file per page number when replacing artwork.
 
