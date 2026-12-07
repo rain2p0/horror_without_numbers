@@ -24,6 +24,11 @@ const sessions = [
     numbered: /^Iron-Lung-Session-02-Page-(\d+)\.png$/,
     manifest: 'pages-session-2.json',
   },
+  {
+    opening: [['Horror-Without-Numbers-Session-03-Page-01-Eden.png', 'Page 1']],
+    numbered: /^Horror-Without-Numbers-Session-03-Page-(\d+)\.png$/,
+    manifest: 'pages-session-3.json',
+  },
 ];
 await mkdir(output, { recursive: true });
 await cp(path.join(root, 'public'), output, { recursive: true });
@@ -41,4 +46,4 @@ for (const { opening, numbered, manifest } of sessions) {
   ]);
   await writeFile(path.join(output, manifest), JSON.stringify(pages, null, 2));
 }
-console.log('Built Rite of Spring with both sessions.');
+console.log(`Built Rite of Spring with ${sessions.length} sessions.`);

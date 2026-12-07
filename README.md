@@ -1,6 +1,6 @@
 # Rite of Spring
 
-A minimal, static reader for the Iron Lung comic. The landing page lists the two sessions in order. Select a title page to open that session in the reader.
+A minimal, static reader for the Iron Lung comic. The landing page lists the sessions in order. Select a title page to open that session in the reader.
 
 - Phones: open at the start of the selected session, scroll down to read, and pinch to zoom.
 - Desktops: scroll continuously, jump with the page selector, or turn pages with the left and right arrow keys.
@@ -18,9 +18,9 @@ Run `npm run build`. Upload the contents of `dist/` to any static host. All asse
 
 ## Artwork
 
-Source: Google Drive → Iron Lung → comics. Session 1 starts with a pre-title page, then its cover and pages 00–09. Session 2 includes its title page and pages 00–17. The PNG files are full-resolution originals for readable zooming.
+Source: Google Drive. Session 1 starts with a pre-title page, then its cover and pages 00–09. Session 2 includes its title page and pages 00–17. Session 3 includes pages 01–22, opening on the Eden title page. The PNG files are full-resolution originals for readable zooming.
 
-To add pages, copy `Iron-Lung-Page-NN.png` for Session 1 or `Iron-Lung-Session-02-Page-NN.png` for Session 2 into `public/comics/` and rebuild. The build reads image dimensions and orders each session numerically. Keep one file per page number when replacing artwork.
+To add pages, copy `Iron-Lung-Page-NN.png` for Session 1, `Iron-Lung-Session-02-Page-NN.png` for Session 2, or `Horror-Without-Numbers-Session-03-Page-NN.png` for Session 3 into `public/comics/` and rebuild. The build reads image dimensions and orders each session numerically. Keep one file per page number when replacing artwork.
 
 ## GitHub Pages
 

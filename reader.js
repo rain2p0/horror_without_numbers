@@ -10,8 +10,9 @@ const fitWidth = document.querySelector('#fit-width');
 const fullscreen = document.querySelector('#fullscreen');
 const fullscreenMessage = document.querySelector('#fullscreen-message');
 const mobile = matchMedia('(max-width: 759px), (hover: none) and (pointer: coarse) and (max-height: 600px)');
-const secondSession = new URLSearchParams(window.location.search).get('session') === '2';
-const sessionLabel = secondSession ? 'Session 2' : 'Session 1';
+const requestedSession = new URLSearchParams(window.location.search).get('session');
+const session = ['2', '3'].includes(requestedSession) ? requestedSession : '1';
+const sessionLabel = `Session ${session}`;
 document.title = `Rite of Spring — ${sessionLabel}`;
 document.querySelector('#reader-title').textContent = `Rite of Spring · ${sessionLabel}`;
 reader.setAttribute('aria-label', `Rite of Spring, ${sessionLabel}`);
@@ -172,7 +173,7 @@ function enableDesktopControls() {
 }
 
 async function start() {
-  const response = await fetch(secondSession ? './pages-session-2.json' : './pages.json');
+  const response = await fetch(session === '1' ? './pages.json' : `./pages-session-${session}.json`);
   if (!response.ok) throw new Error('Page list unavailable');
   pages = await response.json();
   if (!pages.length) throw new Error('No pages available');
