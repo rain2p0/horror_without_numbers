@@ -29,6 +29,11 @@ const sessions = [
     numbered: /^Horror-Without-Numbers-Session-03-Page-(\d+)\.png$/,
     manifest: 'pages-session-3.json',
   },
+  {
+    opening: [],
+    numbered: /^Horror-Without-Numbers-Session-04-Page-(\d+)\.png$/,
+    manifest: 'pages-session-4.json',
+  },
 ];
 await mkdir(output, { recursive: true });
 await cp(path.join(root, 'public'), output, { recursive: true });
